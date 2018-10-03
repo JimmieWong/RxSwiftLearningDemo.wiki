@@ -1,1 +1,1 @@
-Welcome to the RxSwiftLearningDemo wiki!
+https://www.polidea.com/blog/8-Mistakes-to-Avoid-while-Using-RxSwiftPart-1/
